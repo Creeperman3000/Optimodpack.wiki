@@ -1,0 +1,1 @@
+Links to community forums, Discord servers, or other platforms where users can seek help or discuss the modpack.
