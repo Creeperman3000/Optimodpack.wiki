@@ -1,0 +1,1 @@
+Explanation of any configuration options provided by the modpack.
