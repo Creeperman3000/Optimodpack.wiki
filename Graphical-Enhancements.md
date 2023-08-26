@@ -1,0 +1,1 @@
+Description of any visual improvements introduced by the modpack.
